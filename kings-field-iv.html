@@ -20,7 +20,7 @@
     <nav>
       <a href="index.html#index">한글패치</a>
       <a href="index.html#about">작업실 소개</a>
-      <a href="https://github.com/spelunky0" target="_blank" rel="noopener">GitHub</a>
+      <!-- <a href="https://github.com/spelunky0" target="_blank" rel="noopener">GitHub</a> -->
     </nav>
   </div>
 </div>
@@ -36,7 +36,7 @@
     <div class="en">King&rsquo;s Field IV — The Ancient City</div>
   </header>
 
-  <div class="ornament">❧</div>
+  <div class="ornament">✦</div>
 
   <section class="prose">
     <p class="lead">프롬소프트웨어가 빚어낸 1인칭 다크 판타지 액션 RPG. 느리고 묵직한 전투와 짙은 침묵의 던전 탐험이 특징으로, 훗날 소울 시리즈로 이어지는 특유의 정서가 이미 이 안에 담겨 있습니다. 그 무게를 우리말로 옮깁니다.</p>
@@ -51,9 +51,11 @@
     <h2>설치 · Installation</h2>
     <div class="ornament">◇</div>
     <ol>
-      <li>정식 구매한 <strong>King&rsquo;s Field IV</strong> 게임 이미지(ISO)를 준비합니다.</li>
+      <li>정식 구매한 <strong>King&rsquo;s Field IV</strong>의 Japan 버전 게임이미지(ISO)를 준비합니다.</li>
       <li>아래 <strong>다운로드</strong>에서 최신 패치를 받습니다.</li>
-      <li>동봉된 패처로 원본 이미지에 패치를 적용합니다. <small>(자세한 절차는 패치 안 <code>README.txt</code> 참고)</small></li>
+      <li>원본 이미지에 패치를 적용합니다.
+        <pre class="cmd"><code>xdelta3 -d -s "King's Field IV (Japan).iso" KingsFieldIV-JP-Korean-v0.8.1.xdelta "King's Field IV Korean.iso"</code></pre>
+      </li>
       <li>패치된 이미지를 실기 또는 에뮬레이터(PCSX2)로 실행합니다.</li>
     </ol>
 
@@ -76,14 +78,14 @@
           <td class="hash">7fae24e3997e9ac357d4be5598daa113dc290732d1c3b48276471d0d6a7217c4</td>
         </tr>
         <tr>
-          <td>v0.7 패치 파일</td>
+          <td>v0.8.1 패치 파일</td>
           <td class="fmt">.xdelta</td>
-          <td class="hash">e359cc847436609419e18e7317cbfb84e11982eaf83acc5eb58bc3963b70121e</td>
+          <td class="hash">f763d54e4353fd70c089866536a0fc6a1a5dc3c848cfbea0a5249620b6cbdc82</td>
         </tr>
         <tr>
           <td>한글패치 적용 후</td>
           <td class="fmt">.iso</td>
-          <td class="hash">87cb9d1f303adf476f6acb1d6ebd13e4575f50a735f6288b871eaaef9676eed6</td>
+          <td class="hash">707f048c14f69098c4f4c0b9a9de2c3642679a6adeb45b9286d2d43de7999a60</td>
         </tr>
       </tbody>
     </table>
@@ -93,19 +95,23 @@
     <ul class="log">
       <li>
         <div class="ver">v0.7<small>2026-08-12</small></div>
-        <div class="txt">초기 번역 완료 및 최초 공개</div>
+        <div class="txt">초벌 번역 적용 완료</div>
+      </li>
+      <li>
+        <div class="ver">v0.8.1<small>2026-08-14</small></div>
+        <div class="txt">번역 검수 및 최초 공개</div>
       </li>
     </ul>
   </section>
 
   <div class="colophon">
     <h2>다운로드 · Download</h2>
-    <a class="dl" href="https://github.com/spelunky0/kings-field-iv/releases/download/v0.7/KingsFieldIV-JP-Korean-v0.7.xdelta" download>v0.7 패치 내려받기 (.xdelta)</a>
+    <a class="dl" href="https://github.com/spelunky0/kings-field-iv/releases/download/v0.8.1/KingsFieldIV-JP-Korean-v0.8.1.xdelta" download>v0.8.1 패치 내려받기 (.xdelta)</a>
     <a class="repo" href="https://github.com/spelunky0/kings-field-iv" target="_blank" rel="noopener">GitHub 저장소</a>
     <div class="spec">
       <span>플랫폼 <b>PS2</b></span>
       <span>상태 <b>배포중</b></span>
-      <span>버전 <b>v0.7</b></span>
+      <span>버전 <b>v0.8.1</b></span>
       <span>이용 <b>비영리·무료</b></span>
     </div>
   </div>

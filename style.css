@@ -156,6 +156,14 @@ img { max-width: 100%; display: block; }
   background: var(--paper-2); border: 1px solid var(--rule); border-radius: 4px;
   padding: 1px 6px; font-size: 14px; font-family: Consolas, monospace; color: var(--seal-deep);
 }
+.prose pre.cmd {
+  margin: 10px 0 4px; padding: 12px 14px; background: var(--paper-2);
+  border: 1px solid var(--rule); border-radius: 6px; overflow-x: auto;
+}
+.prose pre.cmd code {
+  background: none; border: none; padding: 0; white-space: pre;
+  font-size: 13px; line-height: 1.6; color: var(--glow);
+}
 .prose small { color: var(--muted); }
 
 /* 스크린샷 */

@@ -55,7 +55,7 @@
       <li>정식 구매한 <strong>King&rsquo;s Field IV</strong>의 Japan 버전 게임이미지(ISO)를 준비합니다.</li>
       <li>아래 <strong>다운로드</strong>에서 최신 패치를 받습니다.</li>
       <li>원본 이미지에 패치를 적용합니다.
-        <pre class="cmd"><code>xdelta3 -d -s "King's Field IV (Japan).iso" KingsFieldIV-JP-Korean-v0.8.1.xdelta "King's Field IV Korean.iso"</code></pre>
+        <pre class="cmd"><code>xdelta3 -d -s "King's Field IV (Japan).iso" <span class="v-file"></span> "King's Field IV Korean.iso"</code></pre>
       </li>
       <li>패치된 이미지를 실기 또는 에뮬레이터(PCSX2)로 실행합니다.</li>
     </ol>
@@ -79,7 +79,7 @@
           <td class="hash">7fae24e3997e9ac357d4be5598daa113dc290732d1c3b48276471d0d6a7217c4</td>
         </tr>
         <tr>
-          <td>v0.8.1 패치 파일</td>
+          <td><span class="v-tag"></span> 패치 파일</td>
           <td class="fmt">.xdelta</td>
           <td class="hash">f763d54e4353fd70c089866536a0fc6a1a5dc3c848cfbea0a5249620b6cbdc82</td>
         </tr>
@@ -96,23 +96,31 @@
     <ul class="log">
       <li>
         <div class="ver">v0.7<small>2026-08-12</small></div>
-        <div class="txt">초벌 번역 적용 완료</div>
+        <div class="txt">초벌 번역 적용 테스트</div>
       </li>
       <li>
         <div class="ver">v0.8.1<small>2026-08-14</small></div>
-        <div class="txt">번역 검수 및 최초 공개</div>
+        <div class="txt">텍스트영역 재배치 및 최초 공개</div>
+      </li>
+      <li>
+        <div class="ver">v0.8.3<small>2026-08-15</small></div>
+        <div class="txt">NPC 설명 줄바꿈, 대화 띄어쓰기 오류 일괄 수정</div>
+      </li>
+      <li>
+        <div class="ver">v0.8.4<small>2026-08-15</small></div>
+        <div class="txt">NPC 대화 전체 검수</div>
       </li>
     </ul>
   </section>
 
   <div class="colophon">
     <h2>다운로드 · Download</h2>
-    <a class="dl" href="https://github.com/spelunky0/kings-field-iv/releases/download/v0.8.1/KingsFieldIV-JP-Korean-v0.8.1.xdelta" download>v0.8.1 패치 내려받기 (.xdelta)</a>
+    <a class="dl" id="dl-link" href="#" download><span class="v-tag"></span> 패치 내려받기 (.xdelta)</a>
     <a class="repo" href="https://github.com/spelunky0/kings-field-iv" target="_blank" rel="noopener">GitHub 저장소</a>
     <div class="spec">
       <span>플랫폼 <b>PS2</b></span>
       <span>상태 <b>배포중</b></span>
-      <span>버전 <b>v0.8.1</b></span>
+      <span>버전 <b class="v-tag"></b></span>
       <span>이용 <b>비영리·무료</b></span>
     </div>
   </div>
@@ -125,6 +133,21 @@
   </div>
 </footer>
 
+<script>
+// ▼▼ 버전업 시 여기 한 줄만 바꾸면 됩니다 (변경 이력·해시값은 별도 수동 수정) ▼▼
+(function () {
+  const version = "0.8.4";
+
+  const tag  = "v" + version;
+  const file = "KingsFieldIV-JP-Korean-" + tag + ".xdelta";
+  const url  = "https://github.com/spelunky0/kings-field-iv/releases/download/" + tag + "/" + file;
+
+  document.querySelectorAll(".v-tag").forEach(el => el.textContent = tag);
+  document.querySelectorAll(".v-file").forEach(el => el.textContent = file);
+  const dl = document.getElementById("dl-link");
+  if (dl) dl.href = url;
+})();
+</script>
 <script src="app.js"></script>
 </body>
 </html>
